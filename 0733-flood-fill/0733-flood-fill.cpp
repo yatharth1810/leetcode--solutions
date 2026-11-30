@@ -1,28 +1,28 @@
 class Solution {
 public:
-    void dfs(int row,int col,vector<vector<int>>& image,vector<vector<int>>& vis,int color,int incolor){
+    void dfs(int r,int c,vector<vector<int>> &vis,vector<vector<int>> &image,int& color,int& icolor){
         int n = image.size();
         int m = image[0].size();
-        image[row][col] = color;
-        vis[row][col] = 1;
+        
+        vis[r][c] = 1;
+        image[r][c] = color;
         int delrow[] = {-1,0,1,0};
         int delcol[] = {0,-1,0,1};
-        for(int i = 0; i<4; i++){
-            int newr = row + delrow[i];
-            int newc = col + delcol[i];
-            if(newr<n && newr>=0 && newc<m && newc>=0 && (incolor == image[newr][newc]) && vis[newr][newc] == 0){
-                dfs(newr,newc,image,vis,color,incolor);
+        for(int i = 0; i<4 ; i++){
+            int row = r + delrow[i];
+            int col = c + delcol[i];
+            if((row>=0 && col>=0 && row<n && col<m) && (image[row][col] == icolor && !vis[row][col])){
+                dfs(row,col,vis,image,color,icolor);
             }
         }
     }
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        int initialcolor = image[sr][sc]; 
+        int initialcolor = image[sr][sc];
         if(initialcolor == color) return image;
         int n = image.size();
         int m = image[0].size();
-        vector<vector<int>> vis(n,vector<int> (m,0));
-        dfs(sr,sc,image,vis,color,initialcolor);
+        vector<vector<int>> vis(n,vector<int>(m,0));
+        dfs(sr,sc,vis,image,color,initialcolor);
         return image;
-
     }
 };
