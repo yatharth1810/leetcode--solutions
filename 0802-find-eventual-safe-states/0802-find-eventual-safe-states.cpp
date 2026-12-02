@@ -18,7 +18,6 @@ public:
         while(!q.empty()){
             int node = q.front();
             q.pop();
-            int a = 0,b = safeNodes.size();
             
             safeNodes.push_back(node);
             for(auto it : reverse[node]){
