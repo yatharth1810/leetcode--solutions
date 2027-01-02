@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0126-word-ladder-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yatharth1810/leetcode--solutions/tree/main/0127-word-ladder/) | Hard |
 | [0169-majority-element](https://github.com/yatharth1810/leetcode--solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/yatharth1810/leetcode--solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/yatharth1810/leetcode--solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yatharth1810/leetcode--solutions/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0130-surrounded-regions](https://github.com/yatharth1810/leetcode--solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0169-majority-element](https://github.com/yatharth1810/leetcode--solutions/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/yatharth1810/leetcode--solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0229-majority-element-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0542-01-matrix](https://github.com/yatharth1810/leetcode--solutions/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/yatharth1810/leetcode--solutions/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yatharth1810/leetcode--solutions/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -298,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/yatharth1810/leetcode--solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yatharth1810/leetcode--solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Bidirectional Search
 | Problem Name | Difficulty |
@@ -342,8 +345,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/yatharth1810/leetcode--solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0229-majority-element-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/yatharth1810/leetcode--solutions/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/yatharth1810/leetcode--solutions/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
